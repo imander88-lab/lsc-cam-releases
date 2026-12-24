@@ -1,7 +1,7 @@
 {
-  "versionCode": 155,
-  "versionName": "2.0.2",
-  "apkUrl": "https://github.com/imander88-lab/lsc-cam-releases/releases/download/v2.0.2/lsc-cam-2.0.2.apk",
-  "changelog": "Perbaikan dan peningkatan",
+  "versionCode": 184,
+  "versionName": "2.0.3",
+  "apkUrl": "https://github.com/imander88-lab/lsc-cam-releases/releases/download/v2.0.3/lsc-cam-2.0.3.apk",
+  "changelog": "Kalibrasi AWB, Snap Focus,Smootzoom, LUT",
   "forceUpdate": false
 }
