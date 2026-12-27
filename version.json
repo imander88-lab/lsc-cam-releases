@@ -1,7 +1,7 @@
 {
-  "versionCode": 247,
-  "versionName": "2.0.5",
-  "apkUrl": "https://github.com/imander88-lab/lsc-cam-releases/releases/download/v2.0.5/lsc-cam-2.0.5.apk",
-  "changelog": "Kalibrasi Lsc Slow mo, Perbaikan dan peningkatan",
+  "versionCode": 253,
+  "versionName": "2.0.6",
+  "apkUrl": "https://github.com/imander88-lab/lsc-cam-releases/releases/download/v2.0.6/lsc-cam-2.0.6.apk",
+  "changelog": "Tombol direct dan non direct Perbaikan dan peningkatan",
   "forceUpdate": false
 }
