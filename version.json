@@ -1,7 +1,7 @@
 {
-  "versionCode": 294,
-  "versionName": "2.0.8",
-  "apkUrl": "https://github.com/imander88-lab/lsc-cam-releases/releases/download/v2.0.8/lsc-cam-2.0.8.apk",
-  "changelog": "Perbaikan dan peningkatan slow mo, penambahan import/exsport config",
+  "versionCode": 326,
+  "versionName": "2.0.9",
+  "apkUrl": "https://github.com/imander88-lab/lsc-cam-releases/releases/download/v2.0.9/lsc-cam-2.0.9.apk",
+  "changelog": "Perbaikan dan peningkatan",
   "forceUpdate": false
 }
